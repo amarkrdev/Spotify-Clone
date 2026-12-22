@@ -403,9 +403,9 @@ a {
 }
 
 @media (max-width: 485px) {
-    .cards {
+.cards {
     display: flex;
-    gap: 0.4rem;
+    gap: 1rem;
     flex-wrap: wrap;
 }
 
@@ -416,10 +416,10 @@ a {
 }
 
 .card-container {
-    width: 160px;
+    width: 38%;
     background-color: #181818;
     border-radius: 1rem;
-    padding: 0.5rem;
+    padding: 1rem;
     display: flex;
     flex-direction: column;
 }
